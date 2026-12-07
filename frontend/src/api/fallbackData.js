@@ -1,7 +1,7 @@
 /**
  * Mandi Pulse - Reference Market Snapshot & Fallback Provider
  * Synchronized automatically from SQLite Warehouse (v_live_mandi_prices).
- * Generated at: 2026-12-06 15:56:29
+ * Generated at: 2026-12-07 20:05:29
  */
 
 export const METRO_HUBS = [
